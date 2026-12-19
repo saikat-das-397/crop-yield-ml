@@ -1,0 +1,1079 @@
+iso3,Area,Item,Year,hg/ha_yield
+AFG,Afghanistan,Maize,2024,19259.0
+AFG,Afghanistan,Potatoes,2024,136396.0
+AFG,Afghanistan,"Rice, paddy",2024,50619.0
+AFG,Afghanistan,Soybeans,2024,21397.0
+AFG,Afghanistan,Wheat,2024,22609.0
+ALB,Albania,Maize,2024,71242.0
+ALB,Albania,Potatoes,2024,267962.0
+ALB,Albania,Soybeans,2024,24039.0
+ALB,Albania,Wheat,2024,39333.0
+DZA,Algeria,Maize,2024,60000.0
+DZA,Algeria,Potatoes,2024,339440.0
+DZA,Algeria,"Rice, paddy",2024,18991.0
+DZA,Algeria,Sorghum,2024,37204.0
+DZA,Algeria,Wheat,2024,16667.0
+AGO,Angola,Cassava,2024,109766.0
+AGO,Angola,Maize,2024,11890.0
+AGO,Angola,Potatoes,2024,78859.0
+AGO,Angola,"Rice, paddy",2024,28155.0
+AGO,Angola,Sorghum,2024,2457.0
+AGO,Angola,Soybeans,2024,11356.0
+AGO,Angola,Sweet potatoes,2024,106010.0
+AGO,Angola,Wheat,2024,17247.0
+ATG,Antigua and Barbuda,Cassava,2024,36797.0
+ATG,Antigua and Barbuda,Maize,2024,19633.0
+ATG,Antigua and Barbuda,Sweet potatoes,2024,48287.0
+ATG,Antigua and Barbuda,Yams,2024,33144.0
+ARG,Argentina,Cassava,2024,100711.0
+ARG,Argentina,Maize,2024,65808.0
+ARG,Argentina,Potatoes,2024,357775.0
+ARG,Argentina,"Rice, paddy",2024,66236.0
+ARG,Argentina,Sorghum,2024,39853.0
+ARG,Argentina,Soybeans,2024,29450.0
+ARG,Argentina,Sweet potatoes,2024,121446.0
+ARG,Argentina,Wheat,2024,29190.0
+ARM,Armenia,Maize,2024,51881.0
+ARM,Armenia,Potatoes,2024,193105.0
+ARM,Armenia,Wheat,2024,21476.0
+AUS,Australia,Maize,2024,59499.0
+AUS,Australia,Potatoes,2024,407841.0
+AUS,Australia,"Rice, paddy",2024,119144.0
+AUS,Australia,Sorghum,2024,31512.0
+AUS,Australia,Soybeans,2024,29682.0
+AUS,Australia,Sweet potatoes,2024,417943.0
+AUS,Australia,Wheat,2024,26118.0
+AUT,Austria,Maize,2024,98998.0
+AUT,Austria,Potatoes,2024,316731.0
+AUT,Austria,Sorghum,2024,66255.0
+AUT,Austria,Soybeans,2024,27761.0
+AUT,Austria,Wheat,2024,57470.0
+AZE,Azerbaijan,Maize,2024,108137.0
+AZE,Azerbaijan,Potatoes,2024,209902.0
+AZE,Azerbaijan,"Rice, paddy",2024,53127.0
+AZE,Azerbaijan,Sorghum,2024,19327.0
+AZE,Azerbaijan,Soybeans,2024,5569.0
+AZE,Azerbaijan,Wheat,2024,33480.0
+BHS,Bahamas,Cassava,2024,250203.0
+BHS,Bahamas,Maize,2024,77370.0
+BHS,Bahamas,Plantains and others,2024,75833.0
+BHS,Bahamas,Sweet potatoes,2024,33703.0
+BHR,Bahrain,Potatoes,2024,400000.0
+BGD,Bangladesh,Maize,2024,92464.0
+BGD,Bangladesh,Plantains and others,2024,157449.0
+BGD,Bangladesh,Potatoes,2024,231984.0
+BGD,Bangladesh,"Rice, paddy",2024,52906.0
+BGD,Bangladesh,Sorghum,2024,12708.0
+BGD,Bangladesh,Soybeans,2024,18673.0
+BGD,Bangladesh,Sweet potatoes,2024,108065.0
+BGD,Bangladesh,Wheat,2024,37611.0
+BRB,Barbados,Cassava,2024,198703.0
+BRB,Barbados,Maize,2024,27932.0
+BRB,Barbados,Plantains and others,2024,60128.0
+BRB,Barbados,Sweet potatoes,2024,276039.0
+BRB,Barbados,Yams,2024,123972.0
+BLR,Belarus,Maize,2024,56667.0
+BLR,Belarus,Potatoes,2024,220631.0
+BLR,Belarus,Wheat,2024,38194.0
+BEL,Belgium,Maize,2024,83285.0
+BEL,Belgium,Potatoes,2024,395924.0
+BEL,Belgium,Wheat,2024,66248.0
+BLZ,Belize,Cassava,2024,70968.0
+BLZ,Belize,Maize,2024,38199.0
+BLZ,Belize,Plantains and others,2024,160008.0
+BLZ,Belize,Potatoes,2024,89423.0
+BLZ,Belize,"Rice, paddy",2024,48488.0
+BLZ,Belize,Sorghum,2024,28354.0
+BLZ,Belize,Soybeans,2024,16189.0
+BLZ,Belize,Sweet potatoes,2024,64688.0
+BLZ,Belize,Yams,2024,44000.0
+BEN,Benin,Cassava,2024,148993.0
+BEN,Benin,Maize,2024,11905.0
+BEN,Benin,Potatoes,2024,95000.0
+BEN,Benin,"Rice, paddy",2024,38957.0
+BEN,Benin,Sorghum,2024,13152.0
+BEN,Benin,Soybeans,2024,10225.0
+BEN,Benin,Sweet potatoes,2024,91262.0
+BEN,Benin,Yams,2024,160213.0
+BTN,Bhutan,Cassava,2024,43668.0
+BTN,Bhutan,Maize,2024,36695.0
+BTN,Bhutan,Potatoes,2024,122903.0
+BTN,Bhutan,"Rice, paddy",2024,45585.0
+BTN,Bhutan,Soybeans,2024,8643.0
+BTN,Bhutan,Sweet potatoes,2024,19589.0
+BTN,Bhutan,Wheat,2024,11238.0
+BTN,Bhutan,Yams,2024,33860.0
+BOL,Bolivia,Cassava,2024,71283.0
+BOL,Bolivia,Maize,2024,25282.0
+BOL,Bolivia,Plantains and others,2024,118120.0
+BOL,Bolivia,Potatoes,2024,65367.0
+BOL,Bolivia,"Rice, paddy",2024,20730.0
+BOL,Bolivia,Sorghum,2024,27296.0
+BOL,Bolivia,Soybeans,2024,19087.0
+BOL,Bolivia,Sweet potatoes,2024,42441.0
+BOL,Bolivia,Wheat,2024,14408.0
+BIH,Bosnia and Herzegovina,Maize,2024,62500.0
+BIH,Bosnia and Herzegovina,Potatoes,2024,169600.0
+BIH,Bosnia and Herzegovina,Soybeans,2024,20800.0
+BIH,Bosnia and Herzegovina,Wheat,2024,47200.0
+BWA,Botswana,Maize,2024,6000.0
+BWA,Botswana,Potatoes,2024,38522.0
+BWA,Botswana,Sorghum,2024,13248.0
+BWA,Botswana,Sweet potatoes,2024,296584.0
+BWA,Botswana,Wheat,2024,11444.0
+BRA,Brazil,Cassava,2024,154647.0
+BRA,Brazil,Maize,2024,54257.0
+BRA,Brazil,Potatoes,2024,335203.0
+BRA,Brazil,"Rice, paddy",2024,67281.0
+BRA,Brazil,Sorghum,2024,30001.0
+BRA,Brazil,Soybeans,2024,31471.0
+BRA,Brazil,Sweet potatoes,2024,148831.0
+BRA,Brazil,Wheat,2024,26127.0
+BRA,Brazil,Yams,2024,97910.0
+BRN,Brunei Darussalam,Cassava,2024,174590.0
+BRN,Brunei Darussalam,"Rice, paddy",2024,24175.0
+BRN,Brunei Darussalam,Sweet potatoes,2024,81157.0
+BGR,Bulgaria,Maize,2024,32505.0
+BGR,Bulgaria,Potatoes,2024,168301.0
+BGR,Bulgaria,"Rice, paddy",2024,54189.0
+BGR,Bulgaria,Sorghum,2024,19563.0
+BGR,Bulgaria,Soybeans,2024,10862.0
+BGR,Bulgaria,Wheat,2024,59314.0
+BFA,Burkina Faso,Cassava,2024,157680.0
+BFA,Burkina Faso,Maize,2024,16818.0
+BFA,Burkina Faso,Potatoes,2024,19238.0
+BFA,Burkina Faso,"Rice, paddy",2024,22296.0
+BFA,Burkina Faso,Sorghum,2024,10000.0
+BFA,Burkina Faso,Soybeans,2024,11620.0
+BFA,Burkina Faso,Sweet potatoes,2024,114117.0
+BFA,Burkina Faso,Yams,2024,112294.0
+BDI,Burundi,Cassava,2024,78295.0
+BDI,Burundi,Maize,2024,12265.0
+BDI,Burundi,Potatoes,2024,100159.0
+BDI,Burundi,"Rice, paddy",2024,13679.0
+BDI,Burundi,Sorghum,2024,6030.0
+BDI,Burundi,Soybeans,2024,4343.0
+BDI,Burundi,Sweet potatoes,2024,117934.0
+BDI,Burundi,Wheat,2024,7304.0
+BDI,Burundi,Yams,2024,129384.0
+CPV,Cabo Verde,Cassava,2024,79962.0
+CPV,Cabo Verde,Maize,2024,403.0
+CPV,Cabo Verde,Potatoes,2024,113436.0
+CPV,Cabo Verde,Sweet potatoes,2024,139571.0
+KHM,Cambodia,Cassava,2024,238396.0
+KHM,Cambodia,Maize,2024,60855.0
+KHM,Cambodia,"Rice, paddy",2024,36437.0
+KHM,Cambodia,Soybeans,2024,14571.0
+KHM,Cambodia,Sweet potatoes,2024,68977.0
+CMR,Cameroon,Cassava,2024,142615.0
+CMR,Cameroon,Maize,2024,18333.0
+CMR,Cameroon,Plantains and others,2024,86458.0
+CMR,Cameroon,Potatoes,2024,106171.0
+CMR,Cameroon,"Rice, paddy",2024,21599.0
+CMR,Cameroon,Sorghum,2024,16216.0
+CMR,Cameroon,Soybeans,2024,17531.0
+CMR,Cameroon,Sweet potatoes,2024,67802.0
+CMR,Cameroon,Wheat,2024,13370.0
+CMR,Cameroon,Yams,2024,67281.0
+CAN,Canada,Maize,2024,105878.0
+CAN,Canada,Potatoes,2024,416581.0
+CAN,Canada,Soybeans,2024,33054.0
+CAN,Canada,Wheat,2024,33739.0
+CAF,Central African Republic,Cassava,2024,67440.0
+CAF,Central African Republic,Maize,2024,7407.0
+CAF,Central African Republic,Plantains and others,2024,8735.0
+CAF,Central African Republic,Potatoes,2024,10789.0
+CAF,Central African Republic,"Rice, paddy",2024,13624.0
+CAF,Central African Republic,Sorghum,2024,5000.0
+CAF,Central African Republic,Yams,2024,65177.0
+TCD,Chad,Cassava,2024,85405.0
+TCD,Chad,Maize,2024,12728.0
+TCD,Chad,Potatoes,2024,91195.0
+TCD,Chad,"Rice, paddy",2024,13507.0
+TCD,Chad,Sorghum,2024,7162.0
+TCD,Chad,Sweet potatoes,2024,59711.0
+TCD,Chad,Wheat,2024,16282.0
+CHL,Chile,Maize,2024,108063.0
+CHL,Chile,Potatoes,2024,345478.0
+CHL,Chile,"Rice, paddy",2024,68321.0
+CHL,Chile,Sweet potatoes,2024,107949.0
+CHL,Chile,Wheat,2024,60019.0
+HKG,"China, Hong Kong SAR",Sweet potatoes,2024,130053.0
+CHN,China,Cassava,2024,163593.0
+CHN,China,Maize,2024,65918.0
+CHN,China,Potatoes,2024,208047.0
+CHN,China,"Rice, paddy",2024,71545.0
+CHN,China,Sorghum,2024,47701.0
+CHN,China,Soybeans,2024,20010.0
+CHN,China,Sweet potatoes,2024,222073.0
+CHN,China,Wheat,2024,59396.0
+TWN,Taiwan,Cassava,2024,209370.0
+TWN,Taiwan,Maize,2024,60048.0
+TWN,Taiwan,Potatoes,2024,227929.0
+TWN,Taiwan,"Rice, paddy",2024,65720.0
+TWN,Taiwan,Sorghum,2024,10000.0
+TWN,Taiwan,Soybeans,2024,16667.0
+TWN,Taiwan,Sweet potatoes,2024,239682.0
+TWN,Taiwan,Wheat,2024,25000.0
+COL,Colombia,Cassava,2024,106324.0
+COL,Colombia,Maize,2024,43432.0
+COL,Colombia,Plantains and others,2024,94304.0
+COL,Colombia,Potatoes,2024,226986.0
+COL,Colombia,"Rice, paddy",2024,45006.0
+COL,Colombia,Sorghum,2024,23743.0
+COL,Colombia,Soybeans,2024,25245.0
+COL,Colombia,Wheat,2024,31114.0
+COL,Colombia,Yams,2024,116443.0
+COM,Comoros,Cassava,2024,59932.0
+COM,Comoros,Maize,2024,17197.0
+COM,Comoros,Potatoes,2024,151193.0
+COM,Comoros,"Rice, paddy",2024,3003.0
+COM,Comoros,Sweet potatoes,2024,47558.0
+COM,Comoros,Yams,2024,55886.0
+COG,Congo,Cassava,2024,105408.0
+COG,Congo,Maize,2024,10000.0
+COG,Congo,Plantains and others,2024,73141.0
+COG,Congo,Potatoes,2024,86245.0
+COG,Congo,"Rice, paddy",2024,5576.0
+COG,Congo,Sweet potatoes,2024,71717.0
+COG,Congo,Yams,2024,47639.0
+COK,Cook Islands,Cassava,2024,177449.0
+COK,Cook Islands,Sweet potatoes,2024,274810.0
+CRI,Costa Rica,Cassava,2024,100987.0
+CRI,Costa Rica,Maize,2024,18976.0
+CRI,Costa Rica,Plantains and others,2024,114075.0
+CRI,Costa Rica,Potatoes,2024,275484.0
+CRI,Costa Rica,"Rice, paddy",2024,43559.0
+CRI,Costa Rica,Sweet potatoes,2024,29791.0
+CRI,Costa Rica,Yams,2024,130941.0
+CIV,Côte d'Ivoire,Cassava,2024,60866.0
+CIV,Côte d'Ivoire,Maize,2024,25635.0
+CIV,Côte d'Ivoire,Plantains and others,2024,38423.0
+CIV,Côte d'Ivoire,"Rice, paddy",2024,29354.0
+CIV,Côte d'Ivoire,Sorghum,2024,6649.0
+CIV,Côte d'Ivoire,Soybeans,2024,14647.0
+CIV,Côte d'Ivoire,Sweet potatoes,2024,17478.0
+CIV,Côte d'Ivoire,Yams,2024,51127.0
+HRV,Croatia,Maize,2024,75674.0
+HRV,Croatia,Potatoes,2024,179678.0
+HRV,Croatia,Soybeans,2024,24767.0
+HRV,Croatia,Wheat,2024,58821.0
+CUB,Cuba,Cassava,2024,61625.0
+CUB,Cuba,Maize,2024,19130.0
+CUB,Cuba,Plantains and others,2024,71864.0
+CUB,Cuba,Potatoes,2024,174911.0
+CUB,Cuba,"Rice, paddy",2024,20631.0
+CUB,Cuba,Sorghum,2024,15034.0
+CUB,Cuba,Soybeans,2024,25047.0
+CUB,Cuba,Sweet potatoes,2024,65288.0
+CUB,Cuba,Yams,2024,35866.0
+CYP,Cyprus,Potatoes,2024,220946.0
+CYP,Cyprus,Wheat,2024,16867.0
+CZE,Czechia,Maize,2024,81417.0
+CZE,Czechia,Potatoes,2024,288136.0
+CZE,Czechia,Soybeans,2024,26004.0
+CZE,Czechia,Wheat,2024,59567.0
+PRK,North Korea,Maize,2024,39316.0
+PRK,North Korea,Potatoes,2024,32062.0
+PRK,North Korea,"Rice, paddy",2024,46392.0
+PRK,North Korea,Sorghum,2024,13241.0
+PRK,North Korea,Soybeans,2024,11538.0
+PRK,North Korea,Sweet potatoes,2024,136706.0
+PRK,North Korea,Wheat,2024,12010.0
+COD,Democratic Republic of the Congo,Cassava,2024,81526.0
+COD,Democratic Republic of the Congo,Maize,2024,7690.0
+COD,Democratic Republic of the Congo,Plantains and others,2024,44948.0
+COD,Democratic Republic of the Congo,Potatoes,2024,45733.0
+COD,Democratic Republic of the Congo,"Rice, paddy",2024,10519.0
+COD,Democratic Republic of the Congo,Sorghum,2024,6930.0
+COD,Democratic Republic of the Congo,Soybeans,2024,5569.0
+COD,Democratic Republic of the Congo,Sweet potatoes,2024,50120.0
+COD,Democratic Republic of the Congo,Wheat,2024,11250.0
+COD,Democratic Republic of the Congo,Yams,2024,46315.0
+DNK,Denmark,Maize,2024,68857.0
+DNK,Denmark,Potatoes,2024,458349.0
+DNK,Denmark,Wheat,2024,70396.0
+DJI,Djibouti,Maize,2024,20410.0
+DMA,Dominica,Cassava,2024,98882.0
+DMA,Dominica,Maize,2024,16898.0
+DMA,Dominica,Plantains and others,2024,121052.0
+DMA,Dominica,Potatoes,2024,149166.0
+DMA,Dominica,Sweet potatoes,2024,60416.0
+DMA,Dominica,Yams,2024,149533.0
+DOM,Dominican Republic,Cassava,2024,57889.0
+DOM,Dominican Republic,Maize,2024,19165.0
+DOM,Dominican Republic,Plantains and others,2024,160464.0
+DOM,Dominican Republic,Potatoes,2024,287259.0
+DOM,Dominican Republic,"Rice, paddy",2024,51044.0
+DOM,Dominican Republic,Sorghum,2024,14061.0
+DOM,Dominican Republic,Sweet potatoes,2024,94607.0
+DOM,Dominican Republic,Yams,2024,83369.0
+ECU,Ecuador,Cassava,2024,72848.0
+ECU,Ecuador,Maize,2024,43647.0
+ECU,Ecuador,Plantains and others,2024,80601.0
+ECU,Ecuador,Potatoes,2024,161584.0
+ECU,Ecuador,"Rice, paddy",2024,38788.0
+ECU,Ecuador,Sorghum,2024,17065.0
+ECU,Ecuador,Soybeans,2024,13182.0
+ECU,Ecuador,Sweet potatoes,2024,20073.0
+ECU,Ecuador,Wheat,2024,23955.0
+EGY,Egypt,Maize,2024,75853.0
+EGY,Egypt,Potatoes,2024,300944.0
+EGY,Egypt,"Rice, paddy",2024,91315.0
+EGY,Egypt,Sorghum,2024,52000.0
+EGY,Egypt,Soybeans,2024,30000.0
+EGY,Egypt,Sweet potatoes,2024,369932.0
+EGY,Egypt,Wheat,2024,67777.0
+SLV,El Salvador,Cassava,2024,163942.0
+SLV,El Salvador,Maize,2024,30842.0
+SLV,El Salvador,Plantains and others,2024,137505.0
+SLV,El Salvador,Potatoes,2024,323122.0
+SLV,El Salvador,"Rice, paddy",2024,70195.0
+SLV,El Salvador,Sorghum,2024,16132.0
+SLV,El Salvador,Soybeans,2024,19361.0
+SLV,El Salvador,Sweet potatoes,2024,57818.0
+GNQ,Equatorial Guinea,Cassava,2024,31693.0
+GNQ,Equatorial Guinea,Plantains and others,2024,51274.0
+GNQ,Equatorial Guinea,Sweet potatoes,2024,53471.0
+ERI,Eritrea,Maize,2024,10000.0
+ERI,Eritrea,Potatoes,2024,6497.0
+ERI,Eritrea,Sorghum,2024,5185.0
+ERI,Eritrea,Wheat,2024,10000.0
+EST,Estonia,Potatoes,2024,237432.0
+EST,Estonia,Wheat,2024,42970.0
+SWZ,Eswatini,Maize,2024,10714.0
+SWZ,Eswatini,Potatoes,2024,20972.0
+SWZ,Eswatini,"Rice, paddy",2024,27145.0
+SWZ,Eswatini,Sorghum,2024,10000.0
+SWZ,Eswatini,Sweet potatoes,2024,18743.0
+SWZ,Eswatini,Wheat,2024,18539.0
+ETH,Ethiopia,Maize,2024,34436.0
+ETH,Ethiopia,Potatoes,2024,123113.0
+ETH,Ethiopia,"Rice, paddy",2024,29937.0
+ETH,Ethiopia,Sorghum,2024,24848.0
+ETH,Ethiopia,Soybeans,2024,26667.0
+ETH,Ethiopia,Sweet potatoes,2024,284307.0
+ETH,Ethiopia,Wheat,2024,29040.0
+ETH,Ethiopia,Yams,2024,89532.0
+FRO,Faroe Islands,Potatoes,2024,152505.0
+FJI,Fiji,Cassava,2024,176400.0
+FJI,Fiji,Maize,2024,33180.0
+FJI,Fiji,Plantains and others,2024,300000.0
+FJI,Fiji,"Rice, paddy",2024,30000.0
+FJI,Fiji,Sorghum,2024,34598.0
+FJI,Fiji,Sweet potatoes,2024,90000.0
+FJI,Fiji,Yams,2024,200000.0
+FIN,Finland,Potatoes,2024,312486.0
+FIN,Finland,Wheat,2024,35361.0
+FRA,France,Maize,2024,92041.0
+FRA,France,Potatoes,2024,424360.0
+FRA,France,"Rice, paddy",2024,53383.0
+FRA,France,Sorghum,2024,44497.0
+FRA,France,Soybeans,2024,26103.0
+FRA,France,Wheat,2024,59735.0
+PYF,French Polynesia,Cassava,2024,185166.0
+PYF,French Polynesia,Plantains and others,2024,11898.0
+PYF,French Polynesia,Soybeans,2024,20291.0
+PYF,French Polynesia,Sweet potatoes,2024,69218.0
+PYF,French Polynesia,Yams,2024,22558.0
+GAB,Gabon,Cassava,2024,52767.0
+GAB,Gabon,Maize,2024,15614.0
+GAB,Gabon,Plantains and others,2024,69485.0
+GAB,Gabon,"Rice, paddy",2024,27999.0
+GAB,Gabon,Soybeans,2024,8606.0
+GAB,Gabon,Sweet potatoes,2024,20267.0
+GAB,Gabon,Yams,2024,62051.0
+GMB,Gambia,Cassava,2024,44196.0
+GMB,Gambia,Maize,2024,9324.0
+GMB,Gambia,"Rice, paddy",2024,10549.0
+GMB,Gambia,Sorghum,2024,7524.0
+GEO,Georgia,Maize,2024,30697.0
+GEO,Georgia,Potatoes,2024,158214.0
+GEO,Georgia,Soybeans,2024,20000.0
+GEO,Georgia,Wheat,2024,28509.0
+DEU,Germany,Maize,2024,100532.0
+DEU,Germany,Potatoes,2024,450152.0
+DEU,Germany,Soybeans,2024,32543.0
+DEU,Germany,Wheat,2024,70842.0
+GHA,Ghana,Cassava,2024,258650.0
+GHA,Ghana,Maize,2024,27721.0
+GHA,Ghana,Plantains and others,2024,111341.0
+GHA,Ghana,"Rice, paddy",2024,36397.0
+GHA,Ghana,Sorghum,2024,12599.0
+GHA,Ghana,Soybeans,2024,18621.0
+GHA,Ghana,Sweet potatoes,2024,18150.0
+GHA,Ghana,Yams,2024,188490.0
+GRC,Greece,Maize,2024,96738.0
+GRC,Greece,Potatoes,2024,315854.0
+GRC,Greece,"Rice, paddy",2024,79218.0
+GRC,Greece,Sorghum,2024,25429.0
+GRC,Greece,Soybeans,2024,16382.0
+GRC,Greece,Wheat,2024,32081.0
+GRD,Grenada,Cassava,2024,49586.0
+GRD,Grenada,Maize,2024,9966.0
+GRD,Grenada,Plantains and others,2024,78987.0
+GRD,Grenada,Sweet potatoes,2024,27974.0
+GRD,Grenada,Yams,2024,141274.0
+GTM,Guatemala,Cassava,2024,10104.0
+GTM,Guatemala,Maize,2024,22594.0
+GTM,Guatemala,Plantains and others,2024,152045.0
+GTM,Guatemala,Potatoes,2024,255606.0
+GTM,Guatemala,"Rice, paddy",2024,30081.0
+GTM,Guatemala,Sorghum,2024,12418.0
+GTM,Guatemala,Soybeans,2024,26471.0
+GTM,Guatemala,Sweet potatoes,2024,63744.0
+GTM,Guatemala,Wheat,2024,27530.0
+GIN,Guinea,Cassava,2024,91503.0
+GIN,Guinea,Maize,2024,14415.0
+GIN,Guinea,Plantains and others,2024,52389.0
+GIN,Guinea,Potatoes,2024,141631.0
+GIN,Guinea,"Rice, paddy",2024,15116.0
+GIN,Guinea,Sorghum,2024,14444.0
+GIN,Guinea,Sweet potatoes,2024,43583.0
+GIN,Guinea,Yams,2024,83542.0
+GNB,Guinea-Bissau,Cassava,2024,113747.0
+GNB,Guinea-Bissau,Maize,2024,10000.0
+GNB,Guinea-Bissau,Plantains and others,2024,31810.0
+GNB,Guinea-Bissau,"Rice, paddy",2024,14468.0
+GNB,Guinea-Bissau,Sorghum,2024,11600.0
+GNB,Guinea-Bissau,Sweet potatoes,2024,49179.0
+GUY,Guyana,Cassava,2024,414533.0
+GUY,Guyana,Maize,2024,13636.0
+GUY,Guyana,Plantains and others,2024,372191.0
+GUY,Guyana,"Rice, paddy",2024,66535.0
+GUY,Guyana,Sweet potatoes,2024,1032057.0
+GUY,Guyana,Yams,2024,439366.0
+HTI,Haiti,Cassava,2024,44818.0
+HTI,Haiti,Maize,2024,7694.0
+HTI,Haiti,Plantains and others,2024,64965.0
+HTI,Haiti,Potatoes,2024,126953.0
+HTI,Haiti,"Rice, paddy",2024,26177.0
+HTI,Haiti,Sorghum,2024,5314.0
+HTI,Haiti,Sweet potatoes,2024,21810.0
+HTI,Haiti,Yams,2024,44907.0
+HND,Honduras,Cassava,2024,87290.0
+HND,Honduras,Maize,2024,18956.0
+HND,Honduras,Plantains and others,2024,116358.0
+HND,Honduras,Potatoes,2024,147536.0
+HND,Honduras,"Rice, paddy",2024,35164.0
+HND,Honduras,Sorghum,2024,10881.0
+HND,Honduras,Soybeans,2024,20000.0
+HND,Honduras,Sweet potatoes,2024,60472.0
+HND,Honduras,Wheat,2024,5336.0
+HUN,Hungary,Maize,2024,59993.0
+HUN,Hungary,Potatoes,2024,294780.0
+HUN,Hungary,"Rice, paddy",2024,36271.0
+HUN,Hungary,Sorghum,2024,39766.0
+HUN,Hungary,Soybeans,2024,23058.0
+HUN,Hungary,Wheat,2024,57134.0
+ISL,Iceland,Potatoes,2024,133511.0
+IND,India,Cassava,2024,355741.0
+IND,India,Maize,2024,35448.0
+IND,India,Potatoes,2024,245684.0
+IND,India,"Rice, paddy",2024,43132.0
+IND,India,Sorghum,2024,11738.0
+IND,India,Soybeans,2024,11695.0
+IND,India,Sweet potatoes,2024,116747.0
+IND,India,Wheat,2024,35590.0
+IND,India,Yams,2024,250513.0
+IDN,Indonesia,Cassava,2024,282303.0
+IDN,Indonesia,Maize,2024,59400.0
+IDN,Indonesia,Potatoes,2024,188248.0
+IDN,Indonesia,"Rice, paddy",2024,52899.0
+IDN,Indonesia,Soybeans,2024,17047.0
+IDN,Indonesia,Sweet potatoes,2024,215572.0
+IRN,Iran,Maize,2024,66653.0
+IRN,Iran,Potatoes,2024,322796.0
+IRN,Iran,"Rice, paddy",2024,45177.0
+IRN,Iran,Soybeans,2024,24390.0
+IRN,Iran,Wheat,2024,25918.0
+IRQ,Iraq,Maize,2024,50000.0
+IRQ,Iraq,Potatoes,2024,260255.0
+IRQ,Iraq,"Rice, paddy",2024,43441.0
+IRQ,Iraq,Sorghum,2024,28033.0
+IRQ,Iraq,Soybeans,2024,8248.0
+IRQ,Iraq,Wheat,2024,25787.0
+IRL,Ireland,Potatoes,2024,396065.0
+IRL,Ireland,Wheat,2024,81397.0
+ISR,Israel,Maize,2024,156921.0
+ISR,Israel,Potatoes,2024,348558.0
+ISR,Israel,Sorghum,2024,142681.0
+ISR,Israel,Sweet potatoes,2024,159584.0
+ISR,Israel,Wheat,2024,16759.0
+ITA,Italy,Maize,2024,99738.0
+ITA,Italy,Potatoes,2024,287778.0
+ITA,Italy,"Rice, paddy",2024,64068.0
+ITA,Italy,Sorghum,2024,59159.0
+ITA,Italy,Soybeans,2024,33426.0
+ITA,Italy,Wheat,2024,36597.0
+JAM,Jamaica,Cassava,2024,203102.0
+JAM,Jamaica,Maize,2024,13422.0
+JAM,Jamaica,Plantains and others,2024,188187.0
+JAM,Jamaica,Potatoes,2024,144241.0
+JAM,Jamaica,Sweet potatoes,2024,171301.0
+JAM,Jamaica,Yams,2024,177931.0
+JPN,Japan,Maize,2024,26853.0
+JPN,Japan,Potatoes,2024,323091.0
+JPN,Japan,"Rice, paddy",2024,69561.0
+JPN,Japan,Soybeans,2024,16400.0
+JPN,Japan,Sweet potatoes,2024,225472.0
+JPN,Japan,Wheat,2024,44392.0
+JPN,Japan,Yams,2024,252307.0
+JOR,Jordan,Potatoes,2024,399094.0
+JOR,Jordan,Sorghum,2024,199537.0
+JOR,Jordan,Wheat,2024,22045.0
+KAZ,Kazakhstan,Maize,2024,61984.0
+KAZ,Kazakhstan,Potatoes,2024,219139.0
+KAZ,Kazakhstan,"Rice, paddy",2024,52244.0
+KAZ,Kazakhstan,Sorghum,2024,10841.0
+KAZ,Kazakhstan,Soybeans,2024,20964.0
+KAZ,Kazakhstan,Wheat,2024,14216.0
+KEN,Kenya,Cassava,2024,147361.0
+KEN,Kenya,Maize,2024,16662.0
+KEN,Kenya,Plantains and others,2024,122769.0
+KEN,Kenya,Potatoes,2024,96841.0
+KEN,Kenya,"Rice, paddy",2024,65530.0
+KEN,Kenya,Sorghum,2024,9703.0
+KEN,Kenya,Soybeans,2024,10068.0
+KEN,Kenya,Sweet potatoes,2024,126039.0
+KEN,Kenya,Wheat,2024,30441.0
+KEN,Kenya,Yams,2024,88348.0
+KWT,Kuwait,Maize,2024,168728.0
+KWT,Kuwait,Potatoes,2024,381227.0
+KWT,Kuwait,Sweet potatoes,2024,72786.0
+KWT,Kuwait,Wheat,2024,48073.0
+KGZ,Kyrgyzstan,Maize,2024,73246.0
+KGZ,Kyrgyzstan,Potatoes,2024,179244.0
+KGZ,Kyrgyzstan,"Rice, paddy",2024,40390.0
+KGZ,Kyrgyzstan,Sorghum,2024,18079.0
+KGZ,Kyrgyzstan,Soybeans,2024,24161.0
+KGZ,Kyrgyzstan,Wheat,2024,27680.0
+LAO,Laos,Cassava,2024,250915.0
+LAO,Laos,Maize,2024,49738.0
+LAO,Laos,Potatoes,2024,287523.0
+LAO,Laos,"Rice, paddy",2024,41082.0
+LAO,Laos,Soybeans,2024,25904.0
+LAO,Laos,Sweet potatoes,2024,174553.0
+LVA,Latvia,Potatoes,2024,184085.0
+LVA,Latvia,Wheat,2024,45665.0
+LBN,Lebanon,Maize,2024,29960.0
+LBN,Lebanon,Potatoes,2024,272634.0
+LBN,Lebanon,Sorghum,2024,23420.0
+LBN,Lebanon,Wheat,2024,29703.0
+LSO,Lesotho,Maize,2024,6327.0
+LSO,Lesotho,Potatoes,2024,178892.0
+LSO,Lesotho,Sorghum,2024,3959.0
+LSO,Lesotho,Wheat,2024,7195.0
+LBR,Liberia,Cassava,2024,75022.0
+LBR,Liberia,Plantains and others,2024,22137.0
+LBR,Liberia,"Rice, paddy",2024,11117.0
+LBR,Liberia,Soybeans,2024,4304.0
+LBR,Liberia,Sweet potatoes,2024,112562.0
+LBR,Liberia,Yams,2024,86978.0
+LBY,Libya,Maize,2024,22188.0
+LBY,Libya,Potatoes,2024,197661.0
+LBY,Libya,Wheat,2024,7677.0
+LTU,Lithuania,Maize,2024,78746.0
+LTU,Lithuania,Potatoes,2024,180866.0
+LTU,Lithuania,Soybeans,2024,19245.0
+LTU,Lithuania,Wheat,2024,50412.0
+LUX,Luxembourg,Maize,2024,68800.0
+LUX,Luxembourg,Potatoes,2024,300508.0
+LUX,Luxembourg,Soybeans,2024,25000.0
+LUX,Luxembourg,Wheat,2024,51817.0
+MDG,Madagascar,Cassava,2024,79888.0
+MDG,Madagascar,Maize,2024,18327.0
+MDG,Madagascar,Potatoes,2024,60377.0
+MDG,Madagascar,"Rice, paddy",2024,24352.0
+MDG,Madagascar,Sorghum,2024,5668.0
+MDG,Madagascar,Soybeans,2024,6036.0
+MDG,Madagascar,Sweet potatoes,2024,86296.0
+MDG,Madagascar,Wheat,2024,24070.0
+MWI,Malawi,Cassava,2024,254995.0
+MWI,Malawi,Maize,2024,20000.0
+MWI,Malawi,Plantains and others,2024,107997.0
+MWI,Malawi,Potatoes,2024,191841.0
+MWI,Malawi,"Rice, paddy",2024,15855.0
+MWI,Malawi,Sorghum,2024,10529.0
+MWI,Malawi,Soybeans,2024,11731.0
+MWI,Malawi,Sweet potatoes,2024,253547.0
+MWI,Malawi,Wheat,2024,4877.0
+MYS,Malaysia,Cassava,2024,186921.0
+MYS,Malaysia,Maize,2024,41782.0
+MYS,Malaysia,"Rice, paddy",2024,35432.0
+MYS,Malaysia,Sweet potatoes,2024,163222.0
+MYS,Malaysia,Yams,2024,67766.0
+MDV,Maldives,Cassava,2024,14682.0
+MDV,Maldives,Maize,2024,41722.0
+MDV,Maldives,Sorghum,2024,12318.0
+MDV,Maldives,Sweet potatoes,2024,10837.0
+MLI,Mali,Cassava,2024,165730.0
+MLI,Mali,Maize,2024,24733.0
+MLI,Mali,Potatoes,2024,225065.0
+MLI,Mali,"Rice, paddy",2024,34911.0
+MLI,Mali,Sorghum,2024,9688.0
+MLI,Mali,Soybeans,2024,6387.0
+MLI,Mali,Sweet potatoes,2024,161488.0
+MLI,Mali,Wheat,2024,29653.0
+MLI,Mali,Yams,2024,175200.0
+MLT,Malta,Potatoes,2024,135490.0
+MRT,Mauritania,Maize,2024,6429.0
+MRT,Mauritania,Potatoes,2024,59149.0
+MRT,Mauritania,"Rice, paddy",2024,48780.0
+MRT,Mauritania,Sorghum,2024,4750.0
+MRT,Mauritania,Sweet potatoes,2024,18113.0
+MRT,Mauritania,Wheat,2024,21973.0
+MRT,Mauritania,Yams,2024,62592.0
+MUS,Mauritius,Cassava,2024,157800.0
+MUS,Mauritius,Maize,2024,118902.0
+MUS,Mauritius,Potatoes,2024,209565.0
+MUS,Mauritius,Sweet potatoes,2024,158509.0
+MEX,Mexico,Cassava,2024,121375.0
+MEX,Mexico,Maize,2024,37038.0
+MEX,Mexico,Potatoes,2024,327140.0
+MEX,Mexico,"Rice, paddy",2024,70052.0
+MEX,Mexico,Sorghum,2024,35172.0
+MEX,Mexico,Soybeans,2024,21205.0
+MEX,Mexico,Sweet potatoes,2024,203016.0
+MEX,Mexico,Wheat,2024,56585.0
+FSM,Micronesia,Cassava,2024,106962.0
+FSM,Micronesia,Maize,2024,14493.0
+FSM,Micronesia,Plantains and others,2024,5079.0
+FSM,Micronesia,"Rice, paddy",2024,18340.0
+FSM,Micronesia,Sorghum,2024,23919.0
+FSM,Micronesia,Sweet potatoes,2024,54611.0
+MNG,Mongolia,Potatoes,2024,128175.0
+MNG,Mongolia,Wheat,2024,12503.0
+MNE,Montenegro,Maize,2024,36446.0
+MNE,Montenegro,Potatoes,2024,173446.0
+MNE,Montenegro,Wheat,2024,28400.0
+MAR,Morocco,Maize,2024,7224.0
+MAR,Morocco,Potatoes,2024,327816.0
+MAR,Morocco,"Rice, paddy",2024,65000.0
+MAR,Morocco,Sorghum,2024,8926.0
+MAR,Morocco,Soybeans,2024,10000.0
+MAR,Morocco,Sweet potatoes,2024,228406.0
+MAR,Morocco,Wheat,2024,13884.0
+MOZ,Mozambique,Cassava,2024,92000.0
+MOZ,Mozambique,Maize,2024,8100.0
+MOZ,Mozambique,Potatoes,2024,123579.0
+MOZ,Mozambique,"Rice, paddy",2024,6200.0
+MOZ,Mozambique,Sorghum,2024,6066.0
+MOZ,Mozambique,Soybeans,2024,11667.0
+MOZ,Mozambique,Sweet potatoes,2024,50000.0
+MOZ,Mozambique,Wheat,2024,3125.0
+MMR,Myanmar,Cassava,2024,123659.0
+MMR,Myanmar,Maize,2024,39282.0
+MMR,Myanmar,Plantains and others,2024,139563.0
+MMR,Myanmar,Potatoes,2024,156342.0
+MMR,Myanmar,"Rice, paddy",2024,39409.0
+MMR,Myanmar,Sorghum,2024,9548.0
+MMR,Myanmar,Soybeans,2024,10606.0
+MMR,Myanmar,Sweet potatoes,2024,88738.0
+MMR,Myanmar,Wheat,2024,14545.0
+NAM,Namibia,Maize,2024,9330.0
+NAM,Namibia,Potatoes,2024,120631.0
+NAM,Namibia,Sorghum,2024,265.0
+NAM,Namibia,Wheat,2024,70655.0
+NPL,Nepal,Maize,2024,34866.0
+NPL,Nepal,Potatoes,2024,166511.0
+NPL,Nepal,"Rice, paddy",2024,41922.0
+NPL,Nepal,Soybeans,2024,12648.0
+NPL,Nepal,Wheat,2024,29853.0
+NLD,Netherlands,Maize,2024,84511.0
+NLD,Netherlands,Potatoes,2024,417027.0
+NLD,Netherlands,Wheat,2024,69710.0
+NCL,New Caledonia,Cassava,2024,34987.0
+NCL,New Caledonia,Maize,2024,124488.0
+NCL,New Caledonia,Plantains and others,2024,19397.0
+NCL,New Caledonia,Potatoes,2024,69053.0
+NCL,New Caledonia,Sweet potatoes,2024,24440.0
+NCL,New Caledonia,Wheat,2024,6732.0
+NCL,New Caledonia,Yams,2024,7631.0
+NZL,New Zealand,Maize,2024,113006.0
+NZL,New Zealand,Potatoes,2024,513070.0
+NZL,New Zealand,Sweet potatoes,2024,98068.0
+NZL,New Zealand,Wheat,2024,100141.0
+NER,Niger,Cassava,2024,266808.0
+NER,Niger,Maize,2024,12151.0
+NER,Niger,Potatoes,2024,301145.0
+NER,Niger,"Rice, paddy",2024,33824.0
+NER,Niger,Sorghum,2024,5563.0
+NER,Niger,Sweet potatoes,2024,192968.0
+NER,Niger,Wheat,2024,30693.0
+NGA,Nigeria,Cassava,2024,58405.0
+NGA,Nigeria,Maize,2024,20298.0
+NGA,Nigeria,Potatoes,2024,37550.0
+NGA,Nigeria,"Rice, paddy",2024,19965.0
+NGA,Nigeria,Sorghum,2024,10656.0
+NGA,Nigeria,Soybeans,2024,10177.0
+NGA,Nigeria,Sweet potatoes,2024,27100.0
+NGA,Nigeria,Wheat,2024,15741.0
+NGA,Nigeria,Yams,2024,81493.0
+NIU,Niue,Cassava,2024,67069.0
+NIU,Niue,Sweet potatoes,2024,148182.0
+NIU,Niue,Yams,2024,11536.0
+MKD,North Macedonia,Maize,2024,46027.0
+MKD,North Macedonia,Potatoes,2024,166184.0
+MKD,North Macedonia,"Rice, paddy",2024,59641.0
+MKD,North Macedonia,Sorghum,2024,12164.0
+MKD,North Macedonia,Soybeans,2024,17229.0
+MKD,North Macedonia,Wheat,2024,34110.0
+NOR,Norway,Potatoes,2024,298561.0
+NOR,Norway,Wheat,2024,38862.0
+OMN,Oman,Maize,2024,50548.0
+OMN,Oman,Potatoes,2024,308228.0
+OMN,Oman,Sorghum,2024,563897.0
+OMN,Oman,Wheat,2024,31315.0
+PAK,Pakistan,Maize,2024,61333.0
+PAK,Pakistan,Potatoes,2024,249011.0
+PAK,Pakistan,"Rice, paddy",2024,37406.0
+PAK,Pakistan,Sorghum,2024,8274.0
+PAK,Pakistan,Soybeans,2024,6000.0
+PAK,Pakistan,Sweet potatoes,2024,39337.0
+PAK,Pakistan,Wheat,2024,32683.0
+PAN,Panama,Cassava,2024,169527.0
+PAN,Panama,Maize,2024,40074.0
+PAN,Panama,Plantains and others,2024,150258.0
+PAN,Panama,Potatoes,2024,264574.0
+PAN,Panama,"Rice, paddy",2024,42783.0
+PAN,Panama,Sorghum,2024,51862.0
+PAN,Panama,Soybeans,2024,3404.0
+PAN,Panama,Sweet potatoes,2024,125568.0
+PAN,Panama,Yams,2024,70992.0
+PNG,Papua New Guinea,Cassava,2024,98153.0
+PNG,Papua New Guinea,Maize,2024,54053.0
+PNG,Papua New Guinea,Potatoes,2024,57917.0
+PNG,Papua New Guinea,"Rice, paddy",2024,21590.0
+PNG,Papua New Guinea,Sorghum,2024,44294.0
+PNG,Papua New Guinea,Sweet potatoes,2024,51271.0
+PNG,Papua New Guinea,Yams,2024,175441.0
+PRY,Paraguay,Cassava,2024,184720.0
+PRY,Paraguay,Maize,2024,41500.0
+PRY,Paraguay,Potatoes,2024,20893.0
+PRY,Paraguay,"Rice, paddy",2024,56390.0
+PRY,Paraguay,Sorghum,2024,23746.0
+PRY,Paraguay,Soybeans,2024,30400.0
+PRY,Paraguay,Sweet potatoes,2024,91986.0
+PRY,Paraguay,Wheat,2024,17060.0
+PER,Peru,Cassava,2024,127179.0
+PER,Peru,Maize,2024,36558.0
+PER,Peru,Potatoes,2024,195082.0
+PER,Peru,"Rice, paddy",2024,83072.0
+PER,Peru,Sorghum,2024,40000.0
+PER,Peru,Soybeans,2024,22060.0
+PER,Peru,Sweet potatoes,2024,179998.0
+PER,Peru,Wheat,2024,17779.0
+PHL,Philippines,Cassava,2024,100506.0
+PHL,Philippines,Maize,2024,33129.0
+PHL,Philippines,Plantains and others,2024,115518.0
+PHL,Philippines,Potatoes,2024,161050.0
+PHL,Philippines,"Rice, paddy",2024,41084.0
+PHL,Philippines,Sorghum,2024,62667.0
+PHL,Philippines,Soybeans,2024,13595.0
+PHL,Philippines,Sweet potatoes,2024,62349.0
+PHL,Philippines,Yams,2024,46871.0
+POL,Poland,Maize,2024,72241.0
+POL,Poland,Potatoes,2024,301819.0
+POL,Poland,Soybeans,2024,25858.0
+POL,Poland,Wheat,2024,51070.0
+PRT,Portugal,Maize,2024,94771.0
+PRT,Portugal,Potatoes,2024,217224.0
+PRT,Portugal,"Rice, paddy",2024,62092.0
+PRT,Portugal,Wheat,2024,33741.0
+PRI,Puerto Rico,Cassava,2024,54465.0
+PRI,Puerto Rico,Maize,2024,34980.0
+PRI,Puerto Rico,Plantains and others,2024,248539.0
+PRI,Puerto Rico,"Rice, paddy",2024,37646.0
+PRI,Puerto Rico,Sweet potatoes,2024,93323.0
+PRI,Puerto Rico,Yams,2024,59525.0
+QAT,Qatar,Maize,2024,192412.0
+QAT,Qatar,Potatoes,2024,198250.0
+QAT,Qatar,Wheat,2024,23693.0
+KOR,South Korea,Maize,2024,57134.0
+KOR,South Korea,Potatoes,2024,246744.0
+KOR,South Korea,"Rice, paddy",2024,68554.0
+KOR,South Korea,Sorghum,2024,17964.0
+KOR,South Korea,Soybeans,2024,20935.0
+KOR,South Korea,Sweet potatoes,2024,154448.0
+KOR,South Korea,Wheat,2024,39195.0
+MDA,Moldova,Maize,2024,16215.0
+MDA,Moldova,Potatoes,2024,60353.0
+MDA,Moldova,Sorghum,2024,17264.0
+MDA,Moldova,Soybeans,2024,12193.0
+MDA,Moldova,Wheat,2024,32444.0
+ROU,Romania,Maize,2024,28289.0
+ROU,Romania,Potatoes,2024,138702.0
+ROU,Romania,"Rice, paddy",2024,56917.0
+ROU,Romania,Sorghum,2024,19094.0
+ROU,Romania,Soybeans,2024,21691.0
+ROU,Romania,Wheat,2024,40907.0
+RUS,Russia,Maize,2024,58364.0
+RUS,Russia,Potatoes,2024,175985.0
+RUS,Russia,"Rice, paddy",2024,61052.0
+RUS,Russia,Sorghum,2024,12681.0
+RUS,Russia,Soybeans,2024,16949.0
+RUS,Russia,Wheat,2024,30641.0
+RWA,Rwanda,Cassava,2024,139162.0
+RWA,Rwanda,Maize,2024,18335.0
+RWA,Rwanda,Potatoes,2024,79159.0
+RWA,Rwanda,"Rice, paddy",2024,41079.0
+RWA,Rwanda,Sorghum,2024,12136.0
+RWA,Rwanda,Soybeans,2024,5092.0
+RWA,Rwanda,Sweet potatoes,2024,77804.0
+RWA,Rwanda,Wheat,2024,12716.0
+RWA,Rwanda,Yams,2024,89172.0
+KNA,Saint Kitts and Nevis,Sweet potatoes,2024,51048.0
+KNA,Saint Kitts and Nevis,Yams,2024,55284.0
+LCA,Saint Lucia,Cassava,2024,20879.0
+LCA,Saint Lucia,Plantains and others,2024,140354.0
+LCA,Saint Lucia,Sweet potatoes,2024,237071.0
+LCA,Saint Lucia,Yams,2024,153166.0
+VCT,Saint Vincent and the Grenadines,Cassava,2024,293333.0
+VCT,Saint Vincent and the Grenadines,Maize,2024,133438.0
+VCT,Saint Vincent and the Grenadines,Plantains and others,2024,344627.0
+VCT,Saint Vincent and the Grenadines,Sweet potatoes,2024,89306.0
+VCT,Saint Vincent and the Grenadines,Yams,2024,124259.0
+WSM,Samoa,Cassava,2024,124006.0
+WSM,Samoa,Yams,2024,28985.0
+STP,Sao Tome and Principe,Cassava,2024,55192.0
+STP,Sao Tome and Principe,Maize,2024,20040.0
+STP,Sao Tome and Principe,Plantains and others,2024,100319.0
+STP,Sao Tome and Principe,Yams,2024,58057.0
+SAU,Saudi Arabia,Maize,2024,71342.0
+SAU,Saudi Arabia,Potatoes,2024,331721.0
+SAU,Saudi Arabia,"Rice, paddy",2024,24040.0
+SAU,Saudi Arabia,Sorghum,2024,27834.0
+SAU,Saudi Arabia,Wheat,2024,63497.0
+SEN,Senegal,Cassava,2024,148029.0
+SEN,Senegal,Maize,2024,28145.0
+SEN,Senegal,Potatoes,2024,241342.0
+SEN,Senegal,"Rice, paddy",2024,38511.0
+SEN,Senegal,Sorghum,2024,17115.0
+SEN,Senegal,Sweet potatoes,2024,460841.0
+SEN,Senegal,Yams,2024,187338.0
+SRB,Serbia,Maize,2024,51720.0
+SRB,Serbia,Potatoes,2024,270830.0
+SRB,Serbia,Sorghum,2024,31651.0
+SRB,Serbia,Soybeans,2024,15830.0
+SRB,Serbia,Wheat,2024,52830.0
+SYC,Seychelles,Cassava,2024,122848.0
+SLE,Sierra Leone,Cassava,2024,108851.0
+SLE,Sierra Leone,Maize,2024,17037.0
+SLE,Sierra Leone,Plantains and others,2024,55514.0
+SLE,Sierra Leone,"Rice, paddy",2024,14086.0
+SLE,Sierra Leone,Sorghum,2024,10000.0
+SLE,Sierra Leone,Soybeans,2024,6693.0
+SLE,Sierra Leone,Sweet potatoes,2024,82083.0
+SLE,Sierra Leone,Yams,2024,44317.0
+SGP,Singapore,Cassava,2024,23706.0
+SGP,Singapore,Sweet potatoes,2024,16998.0
+SVK,Slovakia,Maize,2024,72231.0
+SVK,Slovakia,Potatoes,2024,282968.0
+SVK,Slovakia,Sorghum,2024,41325.0
+SVK,Slovakia,Soybeans,2024,22515.0
+SVK,Slovakia,Wheat,2024,54457.0
+SVN,Slovenia,Maize,2024,91957.0
+SVN,Slovenia,Potatoes,2024,260979.0
+SVN,Slovenia,Sorghum,2024,46667.0
+SVN,Slovenia,Soybeans,2024,27914.0
+SVN,Slovenia,Wheat,2024,54704.0
+SLB,Solomon Islands,Cassava,2024,161911.0
+SLB,Solomon Islands,"Rice, paddy",2024,18663.0
+SLB,Solomon Islands,Sweet potatoes,2024,140324.0
+SLB,Solomon Islands,Yams,2024,101591.0
+SOM,Somalia,Cassava,2024,95328.0
+SOM,Somalia,Maize,2024,6900.0
+SOM,Somalia,"Rice, paddy",2024,20000.0
+SOM,Somalia,Sorghum,2024,2240.0
+SOM,Somalia,Sweet potatoes,2024,99164.0
+SOM,Somalia,Wheat,2024,4006.0
+ZAF,South Africa,Maize,2024,48743.0
+ZAF,South Africa,Potatoes,2024,379508.0
+ZAF,South Africa,"Rice, paddy",2024,29123.0
+ZAF,South Africa,Sorghum,2024,23278.0
+ZAF,South Africa,Soybeans,2024,16063.0
+ZAF,South Africa,Sweet potatoes,2024,25862.0
+ZAF,South Africa,Wheat,2024,38094.0
+SSD,South Sudan,Cassava,2024,178286.0
+SSD,South Sudan,Maize,2024,9649.0
+SSD,South Sudan,"Rice, paddy",2024,9882.0
+SSD,South Sudan,Sorghum,2024,9424.0
+SSD,South Sudan,Yams,2024,24732.0
+ESP,Spain,Maize,2024,121151.0
+ESP,Spain,Potatoes,2024,321090.0
+ESP,Spain,"Rice, paddy",2024,70493.0
+ESP,Spain,Sorghum,2024,41862.0
+ESP,Spain,Soybeans,2024,35064.0
+ESP,Spain,Wheat,2024,36540.0
+LKA,Sri Lanka,Cassava,2024,143988.0
+LKA,Sri Lanka,Maize,2024,30742.0
+LKA,Sri Lanka,Plantains and others,2024,183173.0
+LKA,Sri Lanka,Potatoes,2024,129748.0
+LKA,Sri Lanka,"Rice, paddy",2024,41511.0
+LKA,Sri Lanka,Sorghum,2024,19277.0
+LKA,Sri Lanka,Soybeans,2024,19272.0
+LKA,Sri Lanka,Sweet potatoes,2024,111241.0
+SDN,Sudan,Maize,2024,9704.0
+SDN,Sudan,Potatoes,2024,120786.0
+SDN,Sudan,"Rice, paddy",2024,44411.0
+SDN,Sudan,Sorghum,2024,6327.0
+SDN,Sudan,Sweet potatoes,2024,69505.0
+SDN,Sudan,Wheat,2024,31465.0
+SDN,Sudan,Yams,2024,20848.0
+SUR,Suriname,Cassava,2024,231936.0
+SUR,Suriname,Maize,2024,40242.0
+SUR,Suriname,Plantains and others,2024,255648.0
+SUR,Suriname,"Rice, paddy",2024,44477.0
+SUR,Suriname,Soybeans,2024,11101.0
+SUR,Suriname,Sweet potatoes,2024,136915.0
+SWE,Sweden,Maize,2024,67686.0
+SWE,Sweden,Potatoes,2024,373113.0
+SWE,Sweden,Wheat,2024,61694.0
+CHE,Switzerland,Maize,2024,99793.0
+CHE,Switzerland,Potatoes,2024,346902.0
+CHE,Switzerland,Soybeans,2024,22816.0
+CHE,Switzerland,Wheat,2024,36686.0
+SYR,Syria,Maize,2024,56844.0
+SYR,Syria,Potatoes,2024,238875.0
+SYR,Syria,Sorghum,2024,20126.0
+SYR,Syria,Soybeans,2024,20629.0
+SYR,Syria,Wheat,2024,19047.0
+TJK,Tajikistan,Maize,2024,158399.0
+TJK,Tajikistan,Potatoes,2024,199629.0
+TJK,Tajikistan,"Rice, paddy",2024,133858.0
+TJK,Tajikistan,Sorghum,2024,31134.0
+TJK,Tajikistan,Soybeans,2024,3300.0
+TJK,Tajikistan,Wheat,2024,32543.0
+THA,Thailand,Cassava,2024,201613.0
+THA,Thailand,Maize,2024,46609.0
+THA,Thailand,Potatoes,2024,181806.0
+THA,Thailand,"Rice, paddy",2024,29827.0
+THA,Thailand,Sorghum,2024,18519.0
+THA,Thailand,Soybeans,2024,16352.0
+THA,Thailand,Wheat,2024,10189.0
+TLS,Timor-Leste,Cassava,2024,35821.0
+TLS,Timor-Leste,Maize,2024,20637.0
+TLS,Timor-Leste,Potatoes,2024,9088.0
+TLS,Timor-Leste,"Rice, paddy",2024,21698.0
+TLS,Timor-Leste,Soybeans,2024,7967.0
+TLS,Timor-Leste,Sweet potatoes,2024,25041.0
+TGO,Togo,Cassava,2024,38008.0
+TGO,Togo,Maize,2024,12562.0
+TGO,Togo,"Rice, paddy",2024,17394.0
+TGO,Togo,Sorghum,2024,9688.0
+TGO,Togo,Soybeans,2024,10094.0
+TGO,Togo,Sweet potatoes,2024,32966.0
+TGO,Togo,Yams,2024,89761.0
+TON,Tonga,Cassava,2024,153232.0
+TON,Tonga,Plantains and others,2024,101206.0
+TON,Tonga,Sweet potatoes,2024,99008.0
+TON,Tonga,Yams,2024,132821.0
+TTO,Trinidad and Tobago,Cassava,2024,121869.0
+TTO,Trinidad and Tobago,Plantains and others,2024,35042.0
+TTO,Trinidad and Tobago,"Rice, paddy",2024,9757.0
+TTO,Trinidad and Tobago,Sweet potatoes,2024,19279.0
+TUN,Tunisia,Potatoes,2024,177386.0
+TUN,Tunisia,Sorghum,2024,5158.0
+TUN,Tunisia,Wheat,2024,21455.0
+TUR,Turkey,Maize,2024,102612.0
+TUR,Turkey,Potatoes,2024,352460.0
+TUR,Turkey,"Rice, paddy",2024,79051.0
+TUR,Turkey,Sorghum,2024,80000.0
+TUR,Turkey,Soybeans,2024,41179.0
+TUR,Turkey,Wheat,2024,30036.0
+TKM,Turkmenistan,Maize,2024,29600.0
+TKM,Turkmenistan,Potatoes,2024,153062.0
+TKM,Turkmenistan,"Rice, paddy",2024,45415.0
+TKM,Turkmenistan,Wheat,2024,16321.0
+UGA,Uganda,Cassava,2024,19709.0
+UGA,Uganda,Maize,2024,21739.0
+UGA,Uganda,Plantains and others,2024,43928.0
+UGA,Uganda,Potatoes,2024,68574.0
+UGA,Uganda,"Rice, paddy",2024,13043.0
+UGA,Uganda,Sorghum,2024,7031.0
+UGA,Uganda,Soybeans,2024,7381.0
+UGA,Uganda,Sweet potatoes,2024,46296.0
+UGA,Uganda,Wheat,2024,16667.0
+UKR,Ukraine,Maize,2024,65996.0
+UKR,Ukraine,Potatoes,2024,175010.0
+UKR,Ukraine,"Rice, paddy",2024,50000.0
+UKR,Ukraine,Sorghum,2024,25961.0
+UKR,Ukraine,Soybeans,2024,24446.0
+UKR,Ukraine,Wheat,2024,45950.0
+ARE,United Arab Emirates,Maize,2024,224743.0
+ARE,United Arab Emirates,Potatoes,2024,228927.0
+GBR,United Kingdom,Potatoes,2024,465811.0
+GBR,United Kingdom,Wheat,2024,72813.0
+TZA,Tanzania,Cassava,2024,64166.0
+TZA,Tanzania,Maize,2024,17563.0
+TZA,Tanzania,Plantains and others,2024,18148.0
+TZA,Tanzania,Potatoes,2024,86694.0
+TZA,Tanzania,"Rice, paddy",2024,31056.0
+TZA,Tanzania,Sorghum,2024,10667.0
+TZA,Tanzania,Soybeans,2024,11964.0
+TZA,Tanzania,Sweet potatoes,2024,64374.0
+TZA,Tanzania,Wheat,2024,13757.0
+TZA,Tanzania,Yams,2024,61951.0
+USA,United States,Maize,2024,112568.0
+USA,United States,Potatoes,2024,508995.0
+USA,United States,"Rice, paddy",2024,86841.0
+USA,United States,Sorghum,2024,38506.0
+USA,United States,Soybeans,2024,34125.0
+USA,United States,Sweet potatoes,2024,186625.0
+USA,United States,Wheat,2024,34462.0
+URY,Uruguay,Maize,2024,46989.0
+URY,Uruguay,Potatoes,2024,233179.0
+URY,Uruguay,"Rice, paddy",2024,93516.0
+URY,Uruguay,Sorghum,2024,32608.0
+URY,Uruguay,Soybeans,2024,32263.0
+URY,Uruguay,Sweet potatoes,2024,96904.0
+URY,Uruguay,Wheat,2024,42772.0
+UZB,Uzbekistan,Maize,2024,119151.0
+UZB,Uzbekistan,Potatoes,2024,298015.0
+UZB,Uzbekistan,"Rice, paddy",2024,83854.0
+UZB,Uzbekistan,Sorghum,2024,61537.0
+UZB,Uzbekistan,Soybeans,2024,43260.0
+UZB,Uzbekistan,Wheat,2024,54095.0
+VUT,Vanuatu,Cassava,2024,159524.0
+VUT,Vanuatu,Maize,2024,6362.0
+VUT,Vanuatu,Potatoes,2024,60000.0
+VUT,Vanuatu,Sweet potatoes,2024,79932.0
+VUT,Vanuatu,Yams,2024,200286.0
+VEN,Venezuela,Cassava,2024,140261.0
+VEN,Venezuela,Maize,2024,43388.0
+VEN,Venezuela,Plantains and others,2024,104457.0
+VEN,Venezuela,Potatoes,2024,214630.0
+VEN,Venezuela,"Rice, paddy",2024,44845.0
+VEN,Venezuela,Sorghum,2024,22508.0
+VEN,Venezuela,Soybeans,2024,18845.0
+VEN,Venezuela,Sweet potatoes,2024,129873.0
+VEN,Venezuela,Wheat,2024,30781.0
+VEN,Venezuela,Yams,2024,105905.0
+VNM,Vietnam,Cassava,2024,203872.0
+VNM,Vietnam,Maize,2024,51066.0
+VNM,Vietnam,Potatoes,2024,171059.0
+VNM,Vietnam,"Rice, paddy",2024,61517.0
+VNM,Vietnam,Soybeans,2024,16269.0
+VNM,Vietnam,Sweet potatoes,2024,120397.0
+YEM,Yemen,Maize,2024,15673.0
+YEM,Yemen,Potatoes,2024,177038.0
+YEM,Yemen,Sorghum,2024,5705.0
+YEM,Yemen,Sweet potatoes,2024,82167.0
+YEM,Yemen,Wheat,2024,15373.0
+ZMB,Zambia,Cassava,2024,117000.0
+ZMB,Zambia,Maize,2024,22080.0
+ZMB,Zambia,Potatoes,2024,209447.0
+ZMB,Zambia,"Rice, paddy",2024,10606.0
+ZMB,Zambia,Sorghum,2024,6332.0
+ZMB,Zambia,Soybeans,2024,10754.0
+ZMB,Zambia,Sweet potatoes,2024,28050.0
+ZMB,Zambia,Wheat,2024,70900.0
+ZWE,Zimbabwe,Cassava,2024,47991.0
+ZWE,Zimbabwe,Maize,2024,7299.0
+ZWE,Zimbabwe,Potatoes,2024,280000.0
+ZWE,Zimbabwe,"Rice, paddy",2024,3287.0
+ZWE,Zimbabwe,Sorghum,2024,4667.0
+ZWE,Zimbabwe,Soybeans,2024,18400.0
+ZWE,Zimbabwe,Sweet potatoes,2024,76627.0
+ZWE,Zimbabwe,Wheat,2024,48629.0

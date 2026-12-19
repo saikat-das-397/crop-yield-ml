@@ -8,3 +8,4 @@ scipy>=1.10
 joblib>=1.2
 mlxtend>=0.22
 jupyter
+pycountry>=22.3

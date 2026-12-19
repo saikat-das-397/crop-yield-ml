@@ -1,0 +1,13 @@
+{
+  "built_on": "2026-12-20",
+  "first_year": 1990,
+  "last_year": 2023,
+  "countries": 181,
+  "rows": 33995,
+  "latest_yield_year": 2024,
+  "sources": [
+    "FAOSTAT Crops and livestock products (QCL)",
+    "FAOSTAT Pesticides Use (RP)",
+    "World Bank Climate Change Knowledge Portal, CRU TS (temperature, precipitation)"
+  ]
+}
